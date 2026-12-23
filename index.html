@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Darshan A V, Network Engineer.">
+  <title>Darshan A V | Data Center Engineer & Network Engineer</title>
+  <style>
+    :root {
+      --bg: #f5f7fb; --surface: #ffffff; --ink: #172033; --muted: #647089;
+      --brand: #175cd3; --brand-dark: #1246a5; --line: #e4e9f2;
+      --soft: #edf4ff; --shadow: 0 14px 40px rgba(25, 45, 85, .08);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.65; }
+    a { color: inherit; }
+    .wrap { width: min(1080px, calc(100% - 40px)); margin: auto; }
+    header { background: rgba(255,255,255,.92); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 10; backdrop-filter: blur(12px); }
+    nav { min-height: 70px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .logo { font-weight: 800; letter-spacing: -.04em; font-size: 1.1rem; }
+    .logo span { color: var(--brand); }
+    .navlinks { display: flex; flex-wrap: wrap; gap: 22px; }
+    .navlinks a { text-decoration: none; color: var(--muted); font-size: .92rem; font-weight: 600; }
+    .navlinks a:hover { color: var(--brand); }
+    .hero { padding: 92px 0 78px; background: radial-gradient(circle at 85% 20%, #dceaff 0, transparent 28%), linear-gradient(135deg, #fff 0%, #f2f6ff 100%); border-bottom: 1px solid var(--line); }
+    .eyebrow { display: inline-flex; align-items: center; gap: 9px; color: var(--brand); background: var(--soft); border: 1px solid #d8e6ff; border-radius: 999px; padding: 7px 13px; font-size: .82rem; font-weight: 700; }
+    .dot { width: 7px; height: 7px; border-radius: 50%; background: #16a36a; }
+    h1 { margin: 22px 0 12px; font-size: clamp(2.7rem, 7vw, 5rem); line-height: 1.04; letter-spacing: -.065em; }
+    h1 span { color: var(--brand); }
+    .hero p { max-width: 690px; color: var(--muted); font-size: 1.12rem; margin: 0; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; padding: 12px 19px; border-radius: 10px; text-decoration: none; font-weight: 700; border: 1px solid var(--brand); transition: .2s; }
+    .primary { background: var(--brand); color: white; }
+    .primary:hover { background: var(--brand-dark); transform: translateY(-1px); }
+    .secondary { color: var(--brand); background: white; }
+    .secondary:hover { background: var(--soft); }
+    section { padding: 70px 0; }
+    .section-head { margin-bottom: 28px; }
+    .kicker { color: var(--brand); text-transform: uppercase; letter-spacing: .13em; font-size: .76rem; font-weight: 800; }
+    h2 { margin: 5px 0 0; font-size: clamp(1.8rem, 4vw, 2.5rem); letter-spacing: -.045em; line-height: 1.2; }
+    .intro { color: var(--muted); max-width: 760px; margin: 14px 0 0; }
+    .about-grid { display: grid; grid-template-columns: 1.3fr .7fr; gap: 22px; }
+    .card { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 26px; box-shadow: var(--shadow); }
+    .card p { color: var(--muted); margin: 0; }
+    .quickfacts { display: grid; gap: 14px; }
+    .fact { padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+    .fact:last-child { border: 0; padding: 0; }
+    .fact strong { display: block; font-size: .9rem; }
+    .fact span { color: var(--muted); font-size: .9rem; }
+    .skills { display: flex; flex-wrap: wrap; gap: 11px; }
+    .skill { padding: 10px 14px; background: white; border: 1px solid var(--line); border-radius: 10px; font-size: .93rem; font-weight: 650; color: #34415a; }
+    .timeline { display: grid; gap: 18px; }
+    .role { position: relative; padding-left: 24px; }
+    .role:before { content: ""; position: absolute; left: 0; top: 8px; width: 10px; height: 10px; border-radius: 50%; background: var(--brand); box-shadow: 0 0 0 5px var(--soft); }
+    .role:after { content: ""; position: absolute; left: 4px; top: 25px; bottom: -24px; width: 2px; background: var(--line); }
+    .role:last-child:after { display: none; }
+    .role h3 { margin: 0; font-size: 1.15rem; }
+    .company { color: var(--brand); font-weight: 700; margin: 3px 0 8px; }
+    .role p { color: var(--muted); margin: 0; }
+    .focus-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .focus h3 { margin: 0 0 8px; font-size: 1.05rem; }
+    .focus p { color: var(--muted); margin: 0; font-size: .94rem; }
+    .contact { background: #14233f; color: white; border-radius: 22px; padding: 38px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .contact p { color: #c7d2e5; margin: 9px 0 0; }
+    .contact .btn { white-space: nowrap; background: white; color: var(--brand-dark); border-color: white; }
+    footer { padding: 25px 0; color: var(--muted); font-size: .88rem; text-align: center; }
+    @media (max-width: 720px) {
+      .navlinks { gap: 12px; }
+      .navlinks a { font-size: .82rem; }
+      .hero { padding: 68px 0 60px; }
+      .about-grid, .focus-grid { grid-template-columns: 1fr; }
+      .contact { align-items: flex-start; flex-direction: column; padding: 28px; }
+    }
+    @media (max-width: 430px) {
+      .wrap { width: min(100% - 28px, 1080px); }
+      nav { align-items: flex-start; flex-direction: column; padding: 14px 0; gap: 8px; }
+      .navlinks { gap: 13px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="wrap" aria-label="Main navigation">
+      <div class="logo">DARSHAN<span>.</span></div>
+      <div class="navlinks">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <div class="eyebrow"><span class="dot"></span> Data Center Engineering</div>
+        <h1>Hi, I'm <span>Darshan A V</span></h1>
+        <p>Data Center Engineer focused on reliable data center infrastructure, server operations, network support, troubleshooting, and service availability.</p>
+        <div class="actions">
+          <a class="btn primary" href="https://www.linkedin.com/in/darshan2411" target="_blank" rel="noopener noreferrer">Connect on LinkedIn ↗</a>
+          <a class="btn secondary" href="#experience">View experience</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap">
+        <div class="section-head"><div class="kicker">About me</div><h2>Keeping data center infrastructure reliable and connected.</h2></div>
+        <div class="about-grid">
+          <div class="card">
+            <p>I am a Data Center Engineer and Network Engineer with 3 years of hands-on experience across data center operations, network infrastructure management, and IT support, and I am currently working at Infosys Limited. My experience includes server and rack installation, hardware troubleshooting, network monitoring, connectivity troubleshooting, structured cabling, and infrastructure maintenance. I focus on supporting critical IT environments, maintaining network availability and system reliability, and resolving technical issues efficiently.</p>
+          </div>
+          <div class="card quickfacts">
+            <div class="fact"><strong>Current designation</strong><span>Data Center Engineer</span></div>
+            <div class="fact"><strong>Experience</strong><span>3 years of hands-on experience; currently 1 month at Infosys Limited</span></div>
+            <div class="fact"><strong>Location</strong><span>Bengaluru, India</span></div>
+            <div class="fact"><strong>Professional profile</strong><span><a href="https://www.linkedin.com/in/darshan2411" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="wrap">
+        <div class="section-head"><div class="kicker">Technical skills</div><h2>Areas of knowledge</h2><p class="intro">Core networking technologies and support areas.</p></div>
+        <div class="skills">
+          <span class="skill">LAN / WAN</span><span class="skill">TCP/IP</span><span class="skill">VLAN</span>
+          <span class="skill">IP Addressing</span><span class="skill">Routing & Switching</span>
+          <span class="skill">Routers & Switches</span><span class="skill">Network Monitoring</span>
+          <span class="skill">Connectivity Troubleshooting</span><span class="skill">Network Maintenance</span>
+          <span class="skill">Incident Support</span><span class="skill">Server & Rack Installation</span><span class="skill">Hardware Troubleshooting</span><span class="skill">Structured Cabling</span><span class="skill">Preventive Maintenance</span><span class="skill">Hardware Replacement</span><span class="skill">Data Center Operations</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="wrap">
+        <div class="section-head"><div class="kicker">Experience</div><h2>Professional journey</h2></div>
+        <div class="card timeline">
+          <article class="role">
+            <h3>Data Center Engineer</h3>
+            <div class="company">Infosys Limited · 1 month · Present</div>
+            <p>Supporting data center operations and network infrastructure, including server and rack installation, hardware troubleshooting, network monitoring, connectivity troubleshooting, structured cabling, and infrastructure maintenance. Focused on service availability, system reliability, incident resolution, and minimizing downtime.</p>
+          </article>
+          <article class="role">
+            <h3>Network Engineer</h3>
+            <div class="company">Atvantiq Networks Private Limited · 1 year</div>
+            <p>Network operations and support, including monitoring connectivity, troubleshooting network issues, and helping maintain reliable network services.</p>
+          </article>
+          <article class="role">
+            <h3>Network Engineer</h3>
+            <div class="company">AVS Telecom · 2 years</div>
+            <p>Experience in network support and infrastructure operations, with a focus on connectivity troubleshooting, maintenance, and day-to-day network reliability.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="section-head"><div class="kicker">What I bring</div><h2>Practical, dependable support</h2></div>
+        <div class="focus-grid">
+          <div class="card focus"><h3>Network troubleshooting</h3><p>Investigating connectivity problems and working toward timely, effective resolution.</p></div>
+          <div class="card focus"><h3>Network operations</h3><p>Supporting routine monitoring and maintenance to help keep services stable.</p></div>
+          <div class="card focus"><h3>Continuous learning</h3><p>Building technical knowledge and adapting to new tools, systems, and networking practices.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <div class="contact">
+          <div><div class="kicker" style="color:#9fc2ff">Get in touch</div><h2>Let's connect.</h2><p>For professional networking and opportunities, reach me through LinkedIn.</p></div>
+          <a class="btn" href="https://www.linkedin.com/in/darshan2411" target="_blank" rel="noopener noreferrer">Visit my LinkedIn ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap">© <span id="year"></span> Darshan A V · Network Engineer</div></footer>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
